@@ -1,0 +1,64 @@
+body {
+    background-color: blueviolet ;
+}
+.btn {
+    width: 200px;
+    padding: 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+
+    background: #bfc4cc;
+    color: rgb(10, 10, 10);
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0.4);
+
+    transition: all 0.3s ease;
+
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 48px;
+    font-weight: bold;
+    color: rgb(12, 19, 26);
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(214, 201, 14);
+}
+
+.btn small {
+    display: block;
+    font-size: 12px;
+    opacity: 0.7;
+    margin: 5px;
+    color: rgb(230, 11, 175);
+}
+
+h3{
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(17, 17, 17);
+}
+
+hr {
+    border: none;
+    height: 4px;
+    background-color: rgb(39, 35, 35);
+    width: 80%;
+    margin: 30px auto;
+}
